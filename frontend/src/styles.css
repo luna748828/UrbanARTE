@@ -104,3 +104,7 @@ option{background:#07061a;color:#f3e9ff}
 .avatar{display:inline-grid;place-items:center;flex:0 0 auto;border-radius:50%;overflow:hidden;border:2px solid var(--ink);background:var(--lilac);color:#07061a;font-family:'Pixelify Sans',monospace;vertical-align:middle}
 .avatar img{width:100%;height:100%;object-fit:cover}
 .subido{display:flex;align-items:center;gap:8px}
+
+/* logo: lata de aerosol junto al nombre */
+.marca{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,28px);flex-wrap:wrap}
+.marca-logo{height:clamp(70px,12vw,130px);width:auto;filter:drop-shadow(0 0 14px rgba(255,62,165,.55));transform:rotate(-4deg)}
